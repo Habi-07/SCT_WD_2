@@ -123,7 +123,7 @@ Through this project, I gained practical experience in:
 
 B.Tech – Computer Science and Engineering (Artificial Intelligence & Machine Learning)
 
-GitHub: [Add your GitHub Profile URL](https://github.com/)
+GitHub: https://github.com/Habi-07
 
 ---
 

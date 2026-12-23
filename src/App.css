@@ -1,0 +1,153 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+.app {
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 25px;
+    background: linear-gradient(135deg, #101827, #243b55);
+    font-family: Arial, sans-serif;
+}
+
+.stopwatch-card {
+    width: 100%;
+    max-width: 550px;
+    padding: 40px 30px;
+    border-radius: 22px;
+    background: #ffffff;
+    text-align: center;
+    box-shadow: 0 15px 40px rgba(0,0,0,0.3);
+}
+
+h1 {
+    color: #172554;
+    letter-spacing: 4px;
+    font-size: 28px;
+}
+
+.subtitle {
+    margin-top: 10px;
+    color: #64748b;
+}
+
+.timer {
+    margin: 40px 0 15px;
+    font-size: clamp(34px, 8vw, 55px);
+    font-weight: bold;
+    color: #172554;
+    font-variant-numeric: tabular-nums;
+}
+
+.status {
+    color: #16a34a;
+    font-size: 13px;
+    margin-bottom: 30px;
+    letter-spacing: 2px;
+}
+
+.buttons {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 12px;
+}
+
+button {
+    padding: 13px 24px;
+    border: none;
+    border-radius: 9px;
+    font-size: 15px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: 0.2s;
+}
+
+    button:hover:not(:disabled) {
+        transform: translateY(-2px);
+        opacity: 0.85;
+    }
+
+    button:disabled {
+        opacity: 0.4;
+        cursor: not-allowed;
+    }
+
+.start {
+    background: #16a34a;
+    color: white;
+}
+
+.pause {
+    background: #f59e0b;
+    color: white;
+}
+
+.lap {
+    background: #2563eb;
+    color: white;
+}
+
+.reset {
+    background: #ef4444;
+    color: white;
+}
+
+.lap-section {
+    margin-top: 40px;
+    text-align: left;
+}
+
+    .lap-section h2 {
+        color: #172554;
+        margin-bottom: 20px;
+        font-size: 20px;
+    }
+
+.empty {
+    text-align: center;
+    color: #94a3b8;
+    padding: 20px;
+}
+
+.lap-heading,
+.lap-row {
+    display: grid;
+    grid-template-columns: 1fr 1.2fr 1.2fr;
+    gap: 8px;
+    padding: 14px 5px;
+    font-size: 13px;
+    text-align: center;
+    font-variant-numeric: tabular-nums;
+}
+
+.lap-heading {
+    color: #64748b;
+    font-weight: bold;
+    border-bottom: 1px solid #e2e8f0;
+}
+
+.lap-row {
+    border-bottom: 1px solid #e2e8f0;
+    color: #334155;
+}
+
+@media (max-width: 480px) {
+    .stopwatch-card {
+        padding: 30px 15px;
+    }
+
+    .lap-heading,
+    .lap-row {
+        font-size: 11px;
+    }
+
+    button {
+        padding: 12px 17px;
+    }
+}
